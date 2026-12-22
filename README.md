@@ -1,79 +1,41 @@
-**Desenvolvedor Full-Stack | Cientista de Dados | Engenheiro de Dados | Analista de Dados**
+# Pablo Ortiz
 
-### **Bancos de Dados e Processamento de Dados**
-![SQL Server](https://img.shields.io/badge/SQL%20Server-CC2927?style=for-the-badge&logo=microsoftsqlserver&logoColor=white)
-![MySQL](https://img.shields.io/badge/MySQL-4479A1?style=for-the-badge&logo=mysql&logoColor=white)
-![MongoDB](https://img.shields.io/badge/MongoDB-4EA94B?style=for-the-badge&logo=mongodb&logoColor=white)
-![PostgreSQL](https://img.shields.io/badge/PostgreSQL-316192?style=for-the-badge&logo=postgresql&logoColor=white)
-![SQLAlchemy](https://img.shields.io/badge/SQLAlchemy-D71F00?style=for-the-badge&logo=sqlalchemy&logoColor=white)
-![Alembic](https://img.shields.io/badge/Alembic-6BA539?style=for-the-badge)
-![Pandas](https://img.shields.io/badge/Pandas-150458?style=for-the-badge&logo=pandas&logoColor=white)
-![NumPy](https://img.shields.io/badge/NumPy-013243?style=for-the-badge&logo=numpy&logoColor=white)
+**AI Engineer · Python, LLMs e Dados**
 
----
+Construo sistemas de IA que rodam todo dia, medidos e testados. Escrevo sobre o que
+funcionou e o que errei em [pabloortiz.dev](https://pabloortiz.dev).
 
-### **Engenharia de Dados e Backend**
-![Python](https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white)
-![FastAPI](https://img.shields.io/badge/FastAPI-009688?style=for-the-badge&logo=fastapi&logoColor=white)
-![Poetry](https://img.shields.io/badge/Poetry-60A5FA?style=for-the-badge&logo=poetry&logoColor=white)
-![Pydantic](https://img.shields.io/badge/Pydantic-E92063?style=for-the-badge&logo=pydantic&logoColor=white)
-![Zod](https://img.shields.io/badge/Zod-3E67B1?style=for-the-badge&logo=zod&logoColor=white)
-![JWT](https://img.shields.io/badge/JWT-000000?style=for-the-badge&logo=jsonwebtokens&logoColor=white)
-![Power BI](https://img.shields.io/badge/Power%20BI-F2C811?style=for-the-badge&logo=powerbi&logoColor=black)
-![Excel](https://img.shields.io/badge/Excel-217346?style=for-the-badge&logo=microsoftexcel&logoColor=white)
-![ETL](https://img.shields.io/badge/ETL-FFD43B?style=for-the-badge&logo=apacheairflow&logoColor=black)
+## Projeto principal: [Copiloto](https://github.com/pablomigueldias/copiloto)
 
----
+[![CI](https://github.com/pablomigueldias/copiloto/actions/workflows/ci.yml/badge.svg)](https://github.com/pablomigueldias/copiloto/actions/workflows/ci.yml)
 
-### **Frontend e UI/UX**
-![HTML5](https://img.shields.io/badge/HTML5-E34F26?style=for-the-badge&logo=html5&logoColor=white)
-![CSS3](https://img.shields.io/badge/CSS3-1572B6?style=for-the-badge&logo=css3&logoColor=white)
-![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?style=for-the-badge&logo=javascript&logoColor=black)
-![TypeScript](https://img.shields.io/badge/TypeScript-3178C6?style=for-the-badge&logo=typescript&logoColor=white)
-![React](https://img.shields.io/badge/React-61DAFB?style=for-the-badge&logo=react&logoColor=black)
-![Next.js](https://img.shields.io/badge/Next.js-000000?style=for-the-badge&logo=next.js&logoColor=white)
-![Tailwind CSS](https://img.shields.io/badge/Tailwind%20CSS-38B2AC?style=for-the-badge&logo=tailwind-css&logoColor=white)
-![Vite](https://img.shields.io/badge/Vite-646CFF?style=for-the-badge&logo=vite&logoColor=white)
-![Framer Motion](https://img.shields.io/badge/Framer%20Motion-0055FF?style=for-the-badge&logo=framer&logoColor=white)
-![CSS Modules](https://img.shields.io/badge/CSS%20Modules-000000?style=for-the-badge&logo=css-modules&logoColor=white)
+Agentes com LLM para carreira, estudo e escrita. Eu uso todo dia.
 
----
+- Transforma uma vaga em currículo pronto para ATS, conferindo por código tudo o que o
+  modelo escreve
+- Transcreve aulas na GPU e entrega a nota de estudo
+- Tem mais de 1.400 testes, com navegador de verdade, rodando no CI a cada PR
+- Sobe com dados fictícios em um comando, sem chave de API
 
-### **Qualidade de Código e Automação**
-![Pytest](https://img.shields.io/badge/Pytest-0A9EDC?style=for-the-badge&logo=pytest&logoColor=white)
-![Ruff](https://img.shields.io/badge/Ruff-D7FF64?style=for-the-badge&logo=python&logoColor=black)
-![Taskipy](https://img.shields.io/badge/Taskipy-FF5733?style=for-the-badge)
+`Python` `FastAPI` `PostgreSQL` `Next.js` `Claude` `Whisper` `Playwright`
 
----
+## Outros projetos
 
-### **Inteligência Artificial e Machine Learning**
-![Scikit-learn](https://img.shields.io/badge/Scikit--learn-F7931E?style=for-the-badge&logo=scikitlearn&logoColor=white)
-![TensorFlow](https://img.shields.io/badge/TensorFlow-FF6F00?style=for-the-badge&logo=tensorflow&logoColor=white)
-![OpenAI](https://img.shields.io/badge/OpenAI-412991?style=for-the-badge&logo=openai&logoColor=white)
-![Rasa](https://img.shields.io/badge/Rasa-5A17EE?style=for-the-badge&logo=rasa&logoColor=white)
-![NLP](https://img.shields.io/badge/NLP-008080?style=for-the-badge)
-![Machine Learning](https://img.shields.io/badge/Machine%20Learning-00C7B7?style=for-the-badge&logo=opsgenie&logoColor=white)
+| projeto | o que é |
+|---|---|
+| [Churn Prediction](https://github.com/pablomigueldias/churn-prediction) | Previsão de churn com o custo de cada erro no modelo · scikit-learn, pandas |
+| [Fraude Pipeline](https://github.com/pablomigueldias/fraude-pipeline) | Detecção de fraude de ponta a ponta: ETL, Random Forest, API e dashboard · FastAPI, Streamlit |
+| [Prompt chaining na AWS](https://github.com/pablomigueldias/projeto-generative-aws) | Três chamadas encadeadas ao Claude, sem Lambda · Step Functions, Bedrock |
+| [Analisador de Opiniões](https://github.com/pablomigueldias/analisador-opinioes) | Sentimento e aspectos em português, rodando offline · spaCy, Transformers |
+| [pabloortiz.dev](https://github.com/pablomigueldias/pabloortiz.dev) | Meu blog e portfólio · Next.js, MDX, Cloudflare Workers |
 
----
+## Com o que trabalho
 
-### **Integração, Deploy e Serviços**
-![Node.js](https://img.shields.io/badge/Node.js-339933?style=for-the-badge&logo=node.js&logoColor=white)
-![Vercel](https://img.shields.io/badge/Vercel-000000?style=for-the-badge&logo=vercel&logoColor=white)
-![Leaflet](https://img.shields.io/badge/Leaflet-19992D?style=for-the-badge&logo=leaflet&logoColor=white)
-![Mailchimp](https://img.shields.io/badge/Mailchimp-FFE01B?style=for-the-badge&logo=mailchimp&logoColor=black)
-![I18n](https://img.shields.io/badge/i18next-26A69A?style=for-the-badge&logo=i18next&logoColor=white)
-![Web APIs](https://img.shields.io/badge/Web%20APIs-00599C?style=for-the-badge&logo=webauthn&logoColor=white)
-![Performance](https://img.shields.io/badge/Performance-4285F4?style=for-the-badge&logo=google-pagespeed-insights&logoColor=white)
-![Local Storage](https://img.shields.io/badge/Local%20Storage-000000?style=for-the-badge&logo=googlechrome&logoColor=white)
+- **IA:** LLMs, agentes, RAG, avaliação e observabilidade, scikit-learn
+- **Dados e backend:** Python, FastAPI, SQLAlchemy, PostgreSQL, pandas, ETL, Power BI
+- **Front-end:** TypeScript, React, Next.js, Tailwind CSS
+- **Engenharia:** pytest, Playwright, Docker, GitHub Actions
 
----
+## Contato
 
-## Objetivo  
-
-Construir uma carreira sólida como **Engenheiro de Dados e Inteligência Artificial**,  
-unindo tecnologia, automação e visão analítica para gerar **soluções inteligentes e escaláveis**.  
-
-
-### Como me encontrar
-
-- 💼 [LinkedIn](https://www.linkedin.com/in/pablo-miguel-dias-ortiz/)
+[LinkedIn](https://www.linkedin.com/in/pablo-miguel-dias-ortiz/) · [pabloortiz.dev](https://pabloortiz.dev)
