@@ -24,7 +24,7 @@ Agentes com LLM para carreira, estudo e escrita. Eu uso todo dia.
 | projeto | o que é |
 |---|---|
 | [Churn Prediction](https://github.com/pablomigueldias/churn-prediction) | Previsão de churn com o custo de cada erro no modelo · scikit-learn, pandas |
-| [Fraude Pipeline](https://github.com/pablomigueldias/fraude-pipeline) | Detecção de fraude de ponta a ponta: ETL, Random Forest, API e dashboard · FastAPI, Streamlit |
+| [Detecção de Fraude em Cartão](https://github.com/pablomigueldias/deteccao-fraude-cartao) | Detecção de fraude com o limiar escolhido pelo custo do erro · XGBoost, scikit-learn, SHAP |
 | [Prompt chaining na AWS](https://github.com/pablomigueldias/projeto-generative-aws) | Três chamadas encadeadas ao Claude, sem Lambda · Step Functions, Bedrock |
 | [Analisador de Opiniões](https://github.com/pablomigueldias/analisador-opinioes) | Sentimento e aspectos em português, rodando offline · spaCy, Transformers |
 | [pabloortiz.dev](https://github.com/pablomigueldias/pabloortiz.dev) | Meu blog e portfólio · Next.js, MDX, Cloudflare Workers |
