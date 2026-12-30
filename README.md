@@ -23,9 +23,9 @@ Agentes com LLM para carreira, estudo e escrita. Eu uso todo dia.
 
 | projeto | o que é |
 |---|---|
+| [Analista de Vendas com IA](https://github.com/pablomigueldias/analista-de-vendas-ia) | Agente que responde sobre vendas só com número conferido no banco · Python, DuckDB, Streamlit |
 | [Detecção de Fraude em Cartão](https://github.com/pablomigueldias/deteccao-fraude-cartao) | Detecção de fraude com o limiar escolhido pelo custo do erro · XGBoost, scikit-learn, SHAP |
 | [Prompt chaining na AWS](https://github.com/pablomigueldias/projeto-generative-aws) | Três chamadas encadeadas ao Claude, sem Lambda · Step Functions, Bedrock |
-| [Analisador de Opiniões](https://github.com/pablomigueldias/analisador-opinioes) | Sentimento e aspectos em português, rodando offline · spaCy, Transformers |
 | [pabloortiz.dev](https://github.com/pablomigueldias/pabloortiz.dev) | Meu blog e portfólio · Next.js, MDX, Cloudflare Workers |
 
 ## Com o que trabalho
